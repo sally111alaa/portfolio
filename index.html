@@ -1,344 +1,1304 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sally Alaa Ahmed — AI Engineer</title>
-<meta name="description" content="Sally Alaa Ahmed — AI Engineer focused on Agentic AI, Generative AI, RAG, Data Engineering and Python backend systems.">
-<style>
-:root{
-  --bg:#07090d; --panel:#0e1219; --panel2:#111722; --text:#f5f7fb; --muted:#9aa5b5;
-  --line:#202735; --accent:#8b7cff; --accent2:#5eead4; --white:#fff;
-  --max:1120px;
-}
-*{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(circle at 80% 0%,rgba(139,124,255,.14),transparent 28%),var(--bg);
-font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);line-height:1.6}
-a{color:inherit;text-decoration:none}.wrap{max-width:var(--max);margin:auto;padding:0 24px}
-nav{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,9,13,.78);backdrop-filter:blur(16px);z-index:10}
-.logo{font-weight:800;letter-spacing:-.04em}.logo span{color:var(--accent)}
-.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--white)}
-.hero{padding:110px 0 90px;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center}
-.eyebrow{color:var(--accent2);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.14em}
-h1{font-size:clamp(48px,7vw,82px);line-height:.98;letter-spacing:-.065em;margin:18px 0 26px;max-width:800px}
-.grad{background:linear-gradient(100deg,#fff 15%,#b6adff 55%,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:19px;color:#b5bfcd;max-width:690px}.actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
-.btn{padding:12px 17px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-weight:700;font-size:14px}
-.btn.primary{background:var(--white);color:#090b10;border-color:var(--white)}.btn:hover{transform:translateY(-1px)}
-.hero-card{border:1px solid var(--line);background:linear-gradient(160deg,var(--panel2),var(--panel));border-radius:22px;padding:26px;box-shadow:0 25px 80px rgba(0,0,0,.28)}
-.status{display:flex;align-items:center;gap:9px;color:#b8c2cf;font-size:13px;margin-bottom:22px}.dot{width:8px;height:8px;border-radius:50%;background:#5eead4;box-shadow:0 0 18px #5eead4}
-.metric{padding:18px 0;border-top:1px solid var(--line)}.metric:first-of-type{border-top:0}.metric b{font-size:30px;letter-spacing:-.04em}.metric span{display:block;color:var(--muted);font-size:13px}
-section{padding:90px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:34px}
-.kicker{color:var(--accent2);font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:800}.section-head h2{font-size:38px;letter-spacing:-.05em;margin:8px 0 0}.section-head p{color:var(--muted);max-width:470px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.card{background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:25px;transition:.2s}
-.card:hover{border-color:#394255;transform:translateY(-2px)}.tag{font-size:12px;color:var(--accent2);font-weight:800}
-.card h3{font-size:24px;letter-spacing:-.04em;margin:10px 0 8px}.card p{color:#aab4c2;margin:0 0 18px}
-.stack{display:flex;flex-wrap:wrap;gap:7px}.stack span{font-size:11px;color:#c8d0dc;border:1px solid #293140;padding:5px 8px;border-radius:999px}
-.project-link{display:inline-block;margin-top:18px;color:#d8d3ff;font-size:13px;font-weight:800}
-.feature{grid-column:span 2}.feature .body{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
-.arch{background:#090c12;border:1px solid var(--line);border-radius:14px;padding:20px;color:#bfc8d5;font:12px/1.8 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap}
-.skills{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.skill{border:1px solid var(--line);border-radius:15px;padding:18px;background:var(--panel)}.skill b{display:block;margin-bottom:7px}.skill span{color:var(--muted);font-size:13px}
-.timeline{border-left:1px solid var(--line);padding-left:25px}.role{margin-bottom:28px}.role h3{margin:0;font-size:19px}.role .date{color:var(--accent2);font-size:12px;font-weight:800}.role p{color:var(--muted);margin:5px 0 0}
-footer{padding:50px 0 70px;color:var(--muted);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:1000px){.skills{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:70px}.grid{grid-template-columns:1fr}.feature{grid-column:auto}.feature .body{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Sally Alaa Ahmed — AI Software Engineer</title>
+
+  <meta
+    name="description"
+    content="Sally Alaa Ahmed — AI Software Engineer building production-oriented LLM applications, agentic systems, RAG pipelines, machine learning systems and backend services."
+  />
+
+  <style>
+    :root {
+      --bg: #07090d;
+      --surface: #0d1118;
+      --surface-2: #111722;
+      --border: #202938;
+      --text: #f4f7fb;
+      --muted: #9ba7b8;
+      --accent: #8b9cff;
+      --accent-2: #b5bfff;
+      --success: #8fe0b5;
+      --max: 1180px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      background:
+        radial-gradient(circle at 80% 0%, rgba(112, 126, 255, 0.10), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(100% - 40px, var(--max));
+      margin: auto;
+    }
+
+    /* NAV */
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(18px);
+      background: rgba(7, 9, 13, 0.78);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .nav-inner {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      font-size: 1.25rem;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      padding: 90px 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-bottom: 25px;
+      background: rgba(255,255,255,0.02);
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      background: var(--success);
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(143,224,181,0.7);
+    }
+
+    h1 {
+      max-width: 900px;
+      font-size: clamp(3rem, 7vw, 6.4rem);
+      line-height: 0.98;
+      letter-spacing: -0.065em;
+      margin-bottom: 28px;
+    }
+
+    .gradient {
+      background: linear-gradient(
+        120deg,
+        #ffffff,
+        #aeb8ff 55%,
+        #7d8cff
+      );
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1.13rem;
+      line-height: 1.8;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 35px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: 0.2s ease;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .button.primary {
+      background: var(--text);
+      color: #080a0e;
+      border-color: var(--text);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      border-color: #39445a;
+    }
+
+    /* METRICS */
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 0 0 120px;
+    }
+
+    .metric {
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 1.5rem;
+      margin-bottom: 4px;
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 45px;
+    }
+
+    .section-label {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.72rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      letter-spacing: -0.045em;
+      line-height: 1.05;
+    }
+
+    .section-description {
+      color: var(--muted);
+      max-width: 700px;
+      margin-top: 15px;
+    }
+
+    /* PROJECTS */
+
+    .projects {
+      display: grid;
+      gap: 18px;
+    }
+
+    .project {
+      position: relative;
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background:
+        linear-gradient(
+          135deg,
+          rgba(255,255,255,0.025),
+          rgba(255,255,255,0.008)
+        ),
+        var(--surface);
+      transition: 0.25s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-3px);
+      border-color: #344056;
+    }
+
+    .project.featured {
+      padding: 38px;
+      background:
+        radial-gradient(circle at 100% 0%, rgba(126, 141, 255, 0.09), transparent 35%),
+        var(--surface);
+    }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: flex-start;
+      margin-bottom: 18px;
+    }
+
+    .project-number {
+      color: #596579;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+
+    .project-category {
+      color: var(--accent-2);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      font-weight: 700;
+    }
+
+    .project h3 {
+      font-size: clamp(1.35rem, 3vw, 2rem);
+      letter-spacing: -0.035em;
+      margin-bottom: 10px;
+    }
+
+    .project p {
+      color: var(--muted);
+      max-width: 850px;
+      line-height: 1.75;
+    }
+
+    .project ul {
+      margin: 18px 0 0 19px;
+      color: #aeb8c7;
+    }
+
+    .project li {
+      margin-bottom: 6px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 22px;
+    }
+
+    .tag {
+      padding: 6px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: #b8c2d1;
+      font-size: 0.76rem;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .project-link {
+      font-size: 0.83rem;
+      color: var(--accent-2);
+      border-bottom: 1px solid transparent;
+    }
+
+    .project-link:hover {
+      border-bottom-color: var(--accent-2);
+    }
+
+    /* ENGINEERING TIMELINE */
+
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 12px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 25px;
+      padding: 23px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: var(--surface);
+    }
+
+    .timeline-year {
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .timeline-item h3 {
+      margin-bottom: 5px;
+      font-size: 1.05rem;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* SKILLS */
+
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .skill-box {
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+
+    .skill-box h3 {
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .skill-box p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.8;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      padding-bottom: 130px;
+    }
+
+    .contact-box {
+      padding: 50px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background:
+        radial-gradient(circle at 90% 0%, rgba(126,141,255,0.11), transparent 35%),
+        var(--surface);
+    }
+
+    .contact-box h2 {
+      max-width: 700px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin: 18px 0 28px;
+      max-width: 650px;
+    }
+
+    footer {
+      padding: 25px 0 35px;
+      border-top: 1px solid var(--border);
+      color: #667184;
+      font-size: 0.8rem;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+      .nav-links {
+        display: none;
+      }
+
+      .metrics {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .skill-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 90px 0 80px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        width: min(100% - 26px, var(--max));
+      }
+
+      h1 {
+        font-size: 3.2rem;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      .project,
+      .project.featured,
+      .contact-box {
+        padding: 24px;
+      }
+
+      section {
+        padding: 75px 0;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<nav><div class="wrap" style="width:100%;display:flex;align-items:center;justify-content:space-between"><a class="logo" href="#">Sally<span>.</span></a><div class="navlinks"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
 
-<main>
-<section class="hero wrap" style="border-top:0">
-  <div>
-    <div class="eyebrow">AI Software Engineer · GenAI · Machine Learning</div>
-    <h1>I build <span class="grad">intelligent systems</span> that solve real problems.</h1>
-    <p class="lead">I'm Sally Alaa Ahmed, a Business Information Systems graduate focused on AI Software Engineering, LLM applications, RAG systems, multi-agent workflows, and machine learning.</p>
-    <div class="actions">
-      <a class="btn primary" href="#work">Explore my work</a>
-      <a class="btn" href="https://github.com/sally111alaa" target="_blank">GitHub ↗</a>
-      <a class="btn" href="#contact">Let's connect</a>
-    </div>
-  </div>
-  <aside class="hero-card">
-    <div class="status"><i class="dot"></i> Open to opportunities</div>
-    <div class="metric"><b>3</b><span>Flagship systems</span></div>
-    <div class="metric"><b>AI + ML</b><span>Core engineering focus</span></div>
-    <div class="metric"><b>Python</b><span>Primary engineering language</span></div>
-  </aside>
-</section>
+  <!-- NAV -->
 
-<section id="work">
-<div class="wrap">
-  <div class="section-head">
-    <div><div class="kicker">Selected work</div><h2>Projects with engineering depth.</h2></div>
-    <p>My strongest systems first, followed by additional AI, ML, backend, data and software projects available on GitHub.</p>
-  </div>
+  <nav>
+    <div class="container nav-inner">
+      <a href="#" class="logo">Sally<span>.</span></a>
 
-  <div class="grid">
-    <article class="card feature">
-      <div class="tag">01 · FLAGSHIP · AGENTIC AI</div>
-      <h3>Mowafak — Multi-Agent AI Recruitment Assistant</h3>
-      <div class="body">
-        <div>
-          <p>AI recruitment workflow for CV screening, voice interview analysis, candidate evaluation and hiring report generation, with responsible-AI controls and human approval.</p>
-          <div class="stack"><span>Python</span><span>FastAPI</span><span>LangGraph</span><span>LangChain</span><span>Gemini</span><span>Whisper</span></div>
-          <a class="project-link" href="https://github.com/sally111alaa/mowafak-ai-prescreen" target="_blank">View repository ↗</a>
-        </div>
-        <div class="arch">Input
-  ↓
-Orchestrator
-  ↓
-CV · Interview · Evaluation
-  ↓
-Responsible AI
-  audit · bias · HR approval
-  ↓
-Recruitment Report</div>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
       </div>
-    </article>
+    </div>
+  </nav>
 
-    <article class="card">
-      <div class="tag">02 · FULL-STACK · GRADUATION PROJECT</div>
-      <h3>FitEats</h3>
-      <p>Multi-role food ordering platform with nutrition tracking, dietary preferences, secure authorization and AI-powered personalized guidance.</p>
-      <div class="stack"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Bootstrap</span><span>Gemini</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/FitEats" target="_blank">View repository ↗</a>
-    </article>
 
-    <article class="card">
-      <div class="tag">03 · AGENTIC AI · BACKEND</div>
-      <h3>Customer Care Copilot</h3>
-      <p>End-to-end customer support copilot with order lookup, shipping/tracking, returns, persistent memory, evaluator-optimizer quality control and safe fallback paths.</p>
-      <div class="stack"><span>Python</span><span>LangGraph</span><span>Gemini</span><span>SQLite</span><span>Pydantic</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/customer-care-copilot" target="_blank">View repository ↗</a>
-    </article>
+  <!-- HERO -->
 
-    <article class="card">
-      <div class="tag">04 · DATA + RAG</div>
-      <h3>AI Meeting Intelligence</h3>
-      <p>Meeting intelligence pipeline for transcripts and presentation slides using Snowflake, Snowpark, Sentence Transformers and RAG-based retrieval.</p>
-      <div class="stack"><span>Python</span><span>Snowflake</span><span>Snowpark</span><span>Sentence Transformers</span><span>RAG</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/AI-Meeting-Intelligence" target="_blank">View repository ↗</a>
-    </article>
+  <main>
 
-    <article class="card">
-      <div class="tag">05 · BACKEND + LLM</div>
-      <h3>Polite Scraper</h3>
-      <p>Fault-tolerant web scraping pipeline with validation, caching, idempotency, retries, failure isolation and LLM enrichment for structured classification and summaries.</p>
-      <div class="stack"><span>Python</span><span>FastAPI</span><span>Requests</span><span>BeautifulSoup</span><span>Pydantic</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/polite-scraper" target="_blank">View repository ↗</a>
-    </article>
+    <section class="hero">
+      <div class="container">
 
-    <article class="card">
-      <div class="tag">06 · ML</div>
-      <h3>Hybrid Recommendation System</h3>
-      <p>Hybrid recommender combining collaborative and content-based filtering with TF-IDF, similarity scoring and MAE/RMSE evaluation.</p>
-      <div class="stack"><span>Python</span><span>Scikit-learn</span><span>Surprise</span><span>TF-IDF</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/movielens-recommender" target="_blank">View repository ↗</a>
-    </article>
+        <div class="eyebrow">
+          <span class="dot"></span>
+          Open to Junior AI Software Engineering opportunities
+        </div>
 
-    <article class="card">
-      <div class="tag">07 · NLP</div>
-      <h3>Mini Arabic GPT</h3>
-      <p>Arabic language-model fine-tuning experiment using a GPT-2 architecture and a subset of Arabic Wikipedia data.</p>
-      <div class="stack"><span>Python</span><span>PyTorch</span><span>Hugging Face</span><span>Transformers</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/mini-arabic-gpt" target="_blank">View repository ↗</a>
-    </article>
+        <h1>
+          I build
+          <span class="gradient">intelligent software systems</span>
+          that solve real problems.
+        </h1>
 
-    <article class="card">
-      <div class="tag">08 · AGENTIC AI</div>
-      <h3>Helios ERP</h3>
-      <p>Minimal AI-driven ERP prototype with specialized business agents, routing, SQLite conversation memory and tool-oriented data access.</p>
-      <div class="stack"><span>Python</span><span>AI Agents</span><span>SQLite</span><span>MCP-style Tools</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/Helios-ERP" target="_blank">View repository ↗</a>
-    </article>
+        <p>
+          I'm Sally Alaa Ahmed, a Business Information Systems graduate focused
+          on AI Software Engineering, GenAI applications, agentic workflows,
+          RAG systems, machine learning and backend engineering.
+        </p>
 
-    <article class="card">
-      <div class="tag">09 · NLP + DEEP LEARNING</div>
-      <h3>Text Cleaner Classifier</h3>
-      <p>Text preprocessing and binary classification pipeline using vectorization and a neural-network classifier.</p>
-      <div class="stack"><span>Python</span><span>NLTK</span><span>Scikit-learn</span><span>TensorFlow</span><span>Keras</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/TextCleaner-Classifier-NLP" target="_blank">View repository ↗</a>
-    </article>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">
+            Explore my work
+          </a>
 
-    <article class="card">
-      <div class="tag">10 · NLP + LLM</div>
-      <h3>Complete LangGraph Support Copilot</h3>
-      <p>LangGraph proof-of-concept demonstrating typed state, conditional routing, parallel execution, evaluator-optimizer flow and structured outputs.</p>
-      <div class="stack"><span>Python</span><span>LangGraph</span><span>Pydantic</span><span>Logging</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/Complete-LangGraph-support-copilot" target="_blank">View repository ↗</a>
-    </article>
+          <a
+            class="button"
+            href="https://github.com/sally111alaa"
+            target="_blank"
+          >
+            GitHub ↗
+          </a>
 
-    <article class="card">
-      <div class="tag">11 · BACKEND · AUTH</div>
-      <h3>FastAPI Supabase Auth</h3>
-      <p>Authentication API with signup, login, JWT-protected routes, logout and interactive API documentation.</p>
-      <div class="stack"><span>Python</span><span>FastAPI</span><span>Supabase</span><span>JWT</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/fastapi-supabase-auth" target="_blank">View repository ↗</a>
-    </article>
+          <a
+            class="button"
+            href="mailto:sallyalaa013@gmail.com"
+          >
+            Contact me
+          </a>
+        </div>
 
-    <article class="card">
-      <div class="tag">12 · AUTOMATION</div>
-      <h3>AI Lead Generation</h3>
-      <p>Automated lead-generation workflow using browser automation and structured data processing.</p>
-      <div class="stack"><span>Python</span><span>Selenium</span><span>Pandas</span><span>OpenPyXL</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/AI-Lead-Generation" target="_blank">View repository ↗</a>
-    </article>
+      </div>
+    </section>
 
-    <article class="card">
-      <div class="tag">13 · COMPUTER VISION / ML</div>
-      <h3>Time Series Anomaly Detection</h3>
-      <p>Anomaly detection exploration using statistical methods and Isolation Forest.</p>
-      <div class="stack"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Isolation Forest</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/Time-series-anomly-detection-" target="_blank">View repository ↗</a>
-    </article>
 
-    <article class="card">
-      <div class="tag">14 · DATA ANALYTICS</div>
-      <h3>E-commerce Sales Analysis</h3>
-      <p>E-commerce analytics project covering exploratory analysis, RFM customer segmentation, time-series forecasting and dashboarding.</p>
-      <div class="stack"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Plotly</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/ecommerce-sales-analysis" target="_blank">View repository ↗</a>
-    </article>
+    <!-- METRICS -->
 
-    <article class="card">
-      <div class="tag">15 · DATA ENGINEERING</div>
-      <h3>Coffee Shop Analysis</h3>
-      <p>Data processing and analytics workflow using Spark and Spark SQL with structured outputs.</p>
-      <div class="stack"><span>PySpark</span><span>Databricks</span><span>Spark SQL</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/coffee-shop-analysis" target="_blank">View repository ↗</a>
-    </article>
+    <div class="container">
+      <div class="metrics">
 
-    <article class="card">
-      <div class="tag">16 · DATABASES</div>
-      <h3>SQL Company Database</h3>
-      <p>Relational database project covering schemas, relationships, joins, aggregations, window functions, CTEs and stored routines.</p>
-      <div class="stack"><span>SQL Server</span><span>T-SQL</span><span>CTEs</span><span>Window Functions</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/sql-company-database" target="_blank">View repository ↗</a>
-    </article>
+        <div class="metric">
+          <strong>AI Systems</strong>
+          <span>Agentic AI · RAG · LLM Applications</span>
+        </div>
 
-    <article class="card">
-      <div class="tag">17 · BACKEND</div>
-      <h3>Flask SQLite CRUD</h3>
-      <p>Lightweight CRUD application demonstrating database-backed backend development with Flask and SQLite.</p>
-      <div class="stack"><span>Python</span><span>Flask</span><span>SQLite</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/flask-sqlite-crud" target="_blank">View repository ↗</a>
-    </article>
+        <div class="metric">
+          <strong>Backend</strong>
+          <span>Python · FastAPI · APIs · Databases</span>
+        </div>
 
-    <article class="card">
-      <div class="tag">18 · DEV ENVIRONMENT</div>
-      <h3>ML Docker Environment</h3>
-      <p>Containerized machine-learning development environment for reproducible setup and execution.</p>
-      <div class="stack"><span>Python</span><span>Docker</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/ml-docker-environment" target="_blank">View repository ↗</a>
-    </article>
+        <div class="metric">
+          <strong>ML</strong>
+          <span>Classical ML · NLP · Recommendation</span>
+        </div>
 
-    <article class="card">
-      <div class="tag">19 · DEVOPS</div>
-      <h3>Fly Rank Docker</h3>
-      <p>Containerization-focused project demonstrating Dockerfile and Docker Compose based application setup.</p>
-      <div class="stack"><span>Docker</span><span>Docker Compose</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/fly-rank-docker" target="_blank">View repository ↗</a>
-    </article>
+        <div class="metric">
+          <strong>Engineering</strong>
+          <span>Testing · Validation · Fault Tolerance</span>
+        </div>
 
-    <article class="card">
-      <div class="tag">20 · AI / WEB</div>
-      <h3>Jetour AI Advisor</h3>
-      <p>Web-based AI advisor project focused on an automotive recommendation experience.</p>
-      <div class="stack"><span>JavaScript</span><span>HTML</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/jetour-ai-advisor" target="_blank">View repository ↗</a>
-    </article>
+      </div>
+    </div>
 
-    <article class="card">
-      <div class="tag">21 · WEB</div>
-      <h3>Jetour</h3>
-      <p>Web project exploring an automotive-focused user experience and interface implementation.</p>
-      <div class="stack"><span>HTML</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/jetour" target="_blank">View repository ↗</a>
-    </article>
 
-    <article class="card">
-      <div class="tag">22 · NLP</div>
-      <h3>NLP Support System</h3>
-      <p>NLP-focused applied AI project included in the public GitHub portfolio.</p>
-      <div class="stack"><span>Python</span><span>NLP</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/nlp-support-system" target="_blank">View repository ↗</a>
-    </article>
+    <!-- ADVANCED WORK -->
 
-    <article class="card">
-      <div class="tag">23 · AI / LLM</div>
-      <h3>LangChain</h3>
-      <p>Applied LangChain project and experimentation repository.</p>
-      <div class="stack"><span>Python</span><span>LangChain</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/langchain" target="_blank">View repository ↗</a>
-    </article>
+    <section id="work">
+      <div class="container">
 
-    <article class="card">
-      <div class="tag">24 · RECOMMENDER SYSTEM</div>
-      <h3>Book Recommendation System</h3>
-      <p>Recommendation-system project exploring personalized book suggestions.</p>
-      <div class="stack"><span>Python</span><span>Recommendation Systems</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/book-recommendatiin-system" target="_blank">View repository ↗</a>
-    </article>
+        <div class="section-heading">
+          <div class="section-label">01 / Selected Work</div>
 
-    <article class="card">
-      <div class="tag">25 · WEB</div>
-      <h3>First Web Project</h3>
-      <p>Early web-development project kept as part of the public GitHub history.</p>
-      <div class="stack"><span>HTML</span></div>
-      <a class="project-link" href="https://github.com/sally111alaa/first" target="_blank">View repository ↗</a>
-    </article>
+          <h2>
+            Advanced systems first.
+          </h2>
 
-    <article class="card">
-      <div class="tag">26 · DATABASE / WEB</div>
-      <h3>Additional GitHub Work</h3>
-      <p>More experiments and coursework are available across the public repositories, including database, analytics and application work.</p>
-      <a class="project-link" href="https://github.com/sally111alaa?tab=repositories" target="_blank">Browse all repositories ↗</a>
-    </article>
-  </div>
-</div>
-</section>
+          <p class="section-description">
+            A progression from machine learning and data systems toward
+            agentic AI, backend engineering and production-oriented software.
+          </p>
+        </div>
 
-<section id="skills">
-<div class="wrap">
-  <div class="section-head">
-    <div><div class="kicker">Engineering toolkit</div><h2>Technologies I build with.</h2></div>
-    <p>A focused toolkit based on hands-on project work rather than a keyword list.</p>
-  </div>
-  <div class="skills">
-    <div class="skill"><b>Languages</b><span>Python · SQL · JavaScript · PHP</span></div>
-    <div class="skill"><b>AI & LLM</b><span>LangChain · LangGraph · LangFuse · Hugging Face Transformers · RAG · LLM Applications · PyTorch · TensorFlow · Keras · Scikit-learn</span></div>
-    <div class="skill"><b>Backend & Data</b><span>FastAPI · REST APIs · Pydantic · MySQL · SQLite · Snowflake · Redis · Qdrant · Pandas · NumPy</span></div>
-    <div class="skill"><b>Infra & MLOps</b><span>Docker · Docker Compose · GitHub Actions · Linux</span></div>
-    <div class="skill"><b>Software Engineering</b><span>Data Structures & Algorithms · OOP · System Design · Design Patterns · Git · GitHub · Agile</span></div>
-  </div>
-</div>
-</section>
 
-<section id="experience">
-<div class="wrap">
-  <div class="section-head"><div><div class="kicker">Experience</div><h2>Where I've learned to build.</h2></div></div>
-  <div class="timeline">
-    <div class="role"><div class="date">SEP 2025 — OCT 2025</div><h3>Machine Learning Intern · Elevvo</h3><p>Built and evaluated ML solutions across regression, classification, clustering, recommendation, time series and computer vision using Python and scikit-learn.</p></div>
-    <div class="role"><div class="date">AUG 2025 — SEP 2025</div><h3>Summer Intern · CIB</h3><p>Training across digital transformation, ESG strategies and cross-functional banking modules.</p></div>
-    <div class="role"><div class="date">AUG 2024 — SEP 2024</div><h3>Summer Intern · Bank NXT</h3><p>Training on banking software, digital payments and fintech innovations.</p></div>
-    <div class="role"><div class="date">JUL 2024 — AUG 2024</div><h3>Summer Intern · QNB</h3><p>Banking technology training covering core systems and digital tools.</p></div>
-  </div>
-</div>
-</section>
+        <div class="projects">
 
-<section id="contact">
-<div class="wrap">
-  <div class="section-head"><div><div class="kicker">Contact</div><h2>Let's build something useful.</h2></div><p>I'm interested in junior AI Software Engineering and GenAI opportunities.</p></div>
-  <div class="actions">
-    <a class="btn primary" href="mailto:sallyalaa013@gmail.com">Email me</a>
-    <a class="btn" href="https://github.com/sally111alaa" target="_blank">GitHub ↗</a>
-  </div>
-</div>
-</section>
-</main>
 
-<footer class="wrap"><span>© 2026 Sally Alaa Ahmed</span><span>AI · ML · Software Engineering</span></footer>
+          <!-- CUSTOMER CARE -->
+
+          <article class="project featured">
+
+            <div class="project-top">
+              <div>
+                <div class="project-category">
+                  Agentic AI · Backend · Software Engineering
+                </div>
+              </div>
+
+              <div class="project-number">01</div>
+            </div>
+
+            <h3>Customer Care Copilot</h3>
+
+            <p>
+              End-to-end customer support copilot built with LangGraph and
+              Gemini. The system routes customer requests, queries order data,
+              handles shipping and returns, maintains short- and long-term
+              memory, evaluates generated responses and safely falls back when
+              external services or model outputs fail.
+            </p>
+
+            <ul>
+              <li>LangGraph workflow orchestration and conditional routing</li>
+              <li>Order database and shipping API tools</li>
+              <li>Short-term conversation memory</li>
+              <li>Persistent summarized case memory</li>
+              <li>Evaluator-Optimizer quality gate</li>
+              <li>Structured observability and safe fallbacks</li>
+              <li>15 automated tests covering the core workflow</li>
+              <li>Scripted end-to-end demo covering six user stories</li>
+            </ul>
+
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">Gemini</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Pydantic</span>
+              <span class="tag">API Integration</span>
+              <span class="tag">Testing</span>
+              <span class="tag">Observability</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="project-link"
+                href="https://github.com/sally111alaa/customer-care-copilot"
+                target="_blank"
+              >
+                View repository ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- POLITE SCRAPER -->
+
+          <article class="project featured">
+
+            <div class="project-top">
+              <div class="project-category">
+                Backend · Data Pipeline · Reliability
+              </div>
+
+              <div class="project-number">02</div>
+            </div>
+
+            <h3>Polite Scraper</h3>
+
+            <p>
+              Fault-tolerant web scraping pipeline designed as a small
+              production-style data system rather than a simple scraper.
+              It fetches catalogue data, parses and normalizes records,
+              validates schemas, persists results and produces execution
+              reports.
+            </p>
+
+            <ul>
+              <li>Request timeouts and controlled retry policy</li>
+              <li>Local page caching</li>
+              <li>Idempotent processing using canonical product URLs</li>
+              <li>Pydantic schema validation</li>
+              <li>Failure isolation and fault injection</li>
+              <li>Offline fixture-based parser testing</li>
+              <li>Execution and provenance reporting</li>
+            </ul>
+
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Requests</span>
+              <span class="tag">BeautifulSoup</span>
+              <span class="tag">Pydantic</span>
+              <span class="tag">Pytest</span>
+              <span class="tag">Caching</span>
+              <span class="tag">Fault Tolerance</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="project-link"
+                href="https://github.com/sally111alaa/polite-scraper"
+                target="_blank"
+              >
+                View repository ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- HELIOS -->
+
+          <article class="project featured">
+
+            <div class="project-top">
+              <div class="project-category">
+                Agentic AI · MCP · ERP
+              </div>
+
+              <div class="project-number">03</div>
+            </div>
+
+            <h3>Helios ERP Agents</h3>
+
+            <p>
+              AI-driven ERP prototype using specialized domain agents for
+              Sales, Finance, Inventory and Analytics. A router agent
+              determines the appropriate domain and a modular tool registry
+              exposes database and retrieval operations.
+            </p>
+
+            <ul>
+              <li>Router-based agent architecture</li>
+              <li>Sales, Finance, Inventory and Analytics agents</li>
+              <li>SQLite-backed conversation memory</li>
+              <li>MCP-style modular tool registry</li>
+              <li>Local-first execution</li>
+              <li>SQL read/write and retrieval-oriented tools</li>
+            </ul>
+
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">AI Agents</span>
+              <span class="tag">MCP</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Tool Calling</span>
+              <span class="tag">ERP</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="project-link"
+                href="https://github.com/sally111alaa/Helios-ERP"
+                target="_blank"
+              >
+                View repository ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- MOWAFAK -->
+
+          <article class="project">
+
+            <div class="project-top">
+              <div class="project-category">
+                Multi-Agent AI
+              </div>
+
+              <div class="project-number">04</div>
+            </div>
+
+            <h3>Mowafak — AI Recruitment Assistant</h3>
+
+            <p>
+              Multi-agent recruitment workflow for CV screening, interview
+              analysis, candidate evaluation and hiring report generation,
+              with a responsible-AI layer and human approval flow.
+            </p>
+
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">Gemini</span>
+              <span class="tag">Whisper</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="project-link"
+                href="https://github.com/sally111alaa/mowafak-ai-prescreen"
+                target="_blank"
+              >
+                View repository ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- MEETING INTELLIGENCE -->
+
+          <article class="project">
+
+            <div class="project-top">
+              <div class="project-category">
+                Data Engineering · RAG
+              </div>
+
+              <div class="project-number">05</div>
+            </div>
+
+            <h3>AI Meeting Intelligence Platform</h3>
+
+            <p>
+              End-to-end AI data pipeline that stores meeting transcripts and
+              presentation content in Snowflake, creates vector embeddings,
+              and enables semantic and cross-modal retrieval across meetings.
+            </p>
+
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Snowflake</span>
+              <span class="tag">Snowpark</span>
+              <span class="tag">Sentence Transformers</span>
+              <span class="tag">Vector Search</span>
+              <span class="tag">RAG</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="project-link"
+                href="https://github.com/sally111alaa/AI-Meeting-Intelligence"
+                target="_blank"
+              >
+                View repository ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- LANGGRAPH -->
+
+          <article class="project">
+
+            <div class="project-top">
+              <div class="project-category">
+                LLM Engineering
+              </div>
+
+              <div class="project-number">06</div>
+            </div>
+
+            <h3>Complete LangGraph Support Copilot</h3>
+
+            <p>
+              LangGraph engineering project demonstrating typed state,
+              conditional routing, parallel execution, evaluator-optimizer
+              workflows and structured outputs.
+            </p>
+
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">Pydantic</span>
+              <span class="tag">Structured Outputs</span>
+              <span class="tag">Workflow Design</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="project-link"
+                href="https://github.com/sally111alaa/Complete-LangGraph-support-copilot"
+                target="_blank"
+              >
+                View repository ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- FITEATS -->
+
+          <article class="project">
+
+            <div class="project-top">
+              <div class="project-category">
+                Full-Stack · AI
+              </div>
+
+              <div class="project-number">07</div>
+            </div>
+
+            <h3>FitEats</h3>
+
+            <p>
+              Multi-role food ordering platform with nutrition tracking,
+              dietary preferences, authorization and AI-powered personalized
+              meal guidance.
+            </p>
+
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Gemini</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="project-link"
+                href="https://github.com/sally111alaa/FitEats"
+                target="_blank"
+              >
+                View repository ↗
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- RECOMMENDER -->
+
+          <article class="project">
+
+            <div class="project-top">
+              <div class="project-category">
+                Machine Learning
+              </div>
+
+              <div class="project-number">08</div>
+            </div>
+
+            <h3>Hybrid Recommendation System</h3>
+
+            <p>
+              Recommendation engine combining collaborative and content-based
+              filtering with TF-IDF similarity scoring and quantitative
+              evaluation using MAE and RMSE.
+            </p>
+
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">Surprise</span>
+              <span class="tag">TF-IDF</span>
+              <span class="tag">MAE</span>
+              <span class="tag">RMSE</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                class="project-link"
+                href="https://github.com/sally111alaa/movielens-recommender"
+                target="_blank"
+              >
+                View repository ↗
+              </a>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ENGINEERING FOUNDATION -->
+
+    <section id="engineering">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">02 / Engineering Foundation</div>
+
+          <h2>
+            From fundamentals to systems.
+          </h2>
+
+          <p class="section-description">
+            Earlier work that shows the progression behind the current AI
+            engineering stack.
+          </p>
+        </div>
+
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>SQL Company Database</h3>
+              <p>
+                Relational database design, joins, aggregations, CTEs,
+                window functions and stored routines.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>Flask SQLite CRUD</h3>
+              <p>
+                Database-backed backend application demonstrating CRUD,
+                routing and persistence.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>E-commerce Sales Analysis</h3>
+              <p>
+                Exploratory analysis, RFM customer segmentation, time-series
+                forecasting and dashboard-oriented analytics.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>Coffee Shop Analysis</h3>
+              <p>
+                Spark and Spark SQL based data processing and analytical
+                workflow.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>Time-Series Anomaly Detection</h3>
+              <p>
+                Statistical and machine-learning based anomaly detection
+                using Z-score and Isolation Forest approaches.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>Mini Arabic GPT</h3>
+              <p>
+                Arabic language-model fine-tuning experiment using a GPT-2
+                architecture and Arabic text data.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2026</div>
+            <div>
+              <h3>FastAPI + Supabase Authentication</h3>
+              <p>
+                Authentication API with signup, login, JWT-protected routes,
+                logout and interactive API documentation.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2026</div>
+            <div>
+              <h3>AI Lead Generation</h3>
+              <p>
+                Automated lead-generation workflow using browser automation
+                and structured data processing.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">03 / Engineering Toolkit</div>
+
+          <h2>What I build with.</h2>
+
+          <p class="section-description">
+            Focused on technologies demonstrated through projects rather than
+            a keyword-only skills list.
+          </p>
+        </div>
+
+
+        <div class="skill-grid">
+
+          <div class="skill-box">
+            <h3>AI & LLM Engineering</h3>
+            <p>
+              LangChain · LangGraph · RAG · LLM Applications ·
+              Agentic Workflows · Hugging Face · PyTorch · TensorFlow
+            </p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Backend Engineering</h3>
+            <p>
+              Python · FastAPI · Flask · REST APIs · Pydantic ·
+              Authentication · API Integration
+            </p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Data & Databases</h3>
+            <p>
+              SQL · MySQL · SQLite · Snowflake · Snowpark ·
+              Pandas · NumPy · Data Modeling
+            </p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Machine Learning</h3>
+            <p>
+              Scikit-learn · NLP · Recommendation Systems ·
+              Classification · Anomaly Detection · Evaluation Metrics
+            </p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Software Engineering</h3>
+            <p>
+              OOP · Modular Architecture · Validation · Error Handling ·
+              Testing · Fault Isolation · Caching · Idempotency
+            </p>
+          </div>
+
+          <div class="skill-box">
+            <h3>Tools & Infrastructure</h3>
+            <p>
+              Git · GitHub · Docker · Linux · GitHub Actions ·
+              Jupyter · Pytest
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- EXPERIENCE -->
+
+    <section id="experience">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">04 / Experience</div>
+          <h2>Where I've learned to build.</h2>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-year">SEP 2025 — OCT 2025</div>
+            <div>
+              <h3>Machine Learning Intern · Elevvo</h3>
+              <p>
+                Built and evaluated ML solutions across regression,
+                classification, clustering, recommendation, time series
+                and computer vision using Python and scikit-learn.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">AUG 2025 — SEP 2025</div>
+            <div>
+              <h3>Summer Intern · CIB</h3>
+              <p>
+                Training across digital transformation, ESG strategies and
+                cross-functional banking modules.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">AUG 2024 — SEP 2024</div>
+            <div>
+              <h3>Summer Intern · Bank NXT</h3>
+              <p>
+                Training on banking software, digital payments and fintech
+                innovations.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">JUL 2024 — AUG 2024</div>
+            <div>
+              <h3>Summer Intern · QNB</h3>
+              <p>
+                Banking technology training covering core systems and
+                digital tools.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="contact">
+      <div class="container">
+
+        <div class="contact-box">
+
+          <div class="section-label">05 / Contact</div>
+
+          <h2>
+            Let's build something useful.
+          </h2>
+
+          <p>
+            I'm interested in junior AI Software Engineering, GenAI and
+            backend-focused opportunities where I can build reliable,
+            intelligent systems.
+          </p>
+
+          <div class="hero-actions">
+
+            <a
+              class="button primary"
+              href="mailto:sallyalaa013@gmail.com"
+            >
+              Email me
+            </a>
+
+            <a
+              class="button"
+              href="https://github.com/sally111alaa"
+              target="_blank"
+            >
+              GitHub ↗
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer>
+    <div class="container">
+      © 2026 Sally Alaa Ahmed · AI · Machine Learning · Software Engineering
+    </div>
+  </footer>
+
 </body>
 </html>
