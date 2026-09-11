@@ -718,6 +718,120 @@ Run / test instructions ↗
 </article>
 
 
+
+<!-- PROJECT 02 -->
+
+<article class="project featured">
+
+<div class="num">
+02 · ADVANCED · AGENTIC RAG · LANGGRAPH
+</div>
+
+<h3>
+Python 101 Tutor Copilot
+</h3>
+
+<div class="role">
+Agentic RAG tutor with self-reflection, validated tools & observability
+</div>
+
+<p>
+An agentic Python tutoring system built with LangGraph that
+plans each request, retrieves relevant textbook knowledge from
+Qdrant, generates a grounded Level-1 explanation with citations,
+then reflects on its own answer before returning the result.
+Failed reflections can trigger a bounded retrieval-and-revision
+loop instead of blindly returning the first generated answer.
+</p>
+
+<div class="chips">
+
+<span class="chip">Python</span> <span class="chip">LangGraph</span> <span class="chip">Agentic RAG</span> <span class="chip">Qdrant</span> <span class="chip">Gemini</span> <span class="chip">FastAPI</span> <span class="chip">Pydantic</span> <span class="chip">Langfuse</span> <span class="chip">Tool Calling</span> <span class="chip">Evaluation</span>
+
+</div>
+
+<div class="mini-grid">
+
+<div class="detail">
+<b>Agentic workflow</b>
+<span>
+Intake & planning → decision routing → retrieval →
+drafting → reflection → tool execution → finalization,
+with conditional graph edges and bounded retries.
+</span>
+</div>
+
+<div class="detail">
+<b>Agentic RAG</b>
+<span>
+Textbook PDFs are loaded, chapter-aware chunks are created,
+embedded and indexed in Qdrant, then retrieved using
+semantic similarity with a minimum relevance threshold.
+</span>
+</div>
+
+<div class="detail">
+<b>Self-reflection loop</b>
+<span>
+The generated answer is checked for grounding,
+level appropriateness and example alignment. Failed
+checks can route the workflow back to retrieval for revision.
+</span>
+</div>
+
+<div class="detail">
+<b>Validated tools</b>
+<span>
+Practice quizzes, exercise recommendations, question logging
+and TA escalation use strict Pydantic schemas before any
+predefined handler is executed.
+</span>
+</div>
+
+<div class="detail">
+<b>Reliability & safety</b>
+<span>
+Retrieval thresholds, bounded retries, clarification routing,
+structured tool validation and audit logging reduce
+unreliable or unsupported responses.
+</span>
+</div>
+
+<div class="detail">
+<b>Observability & evaluation</b>
+<span>
+Langfuse traces and spans track the agent workflow, while
+evaluation workflows provide a structured way to measure
+answer quality and retrieval behavior.
+</span>
+</div>
+
+</div>
+
+<div class="callout" style="margin-top:20px">
+
+<b>Why this matters:</b>
+this project demonstrates the engineering behind an Agentic RAG
+application — not just an LLM call. It combines stateful
+LangGraph orchestration, vector retrieval, reflection and
+bounded retries, typed tool execution, observability and
+evaluation into one end-to-end tutoring workflow.
+
+</div>
+
+<div class="links">
+
+<a
+href="https://github.com/sally111alaa/python101-tutor-copilot"
+target="_blank">
+GitHub repository ↗ </a>
+
+</div>
+
+</article>
+
+
+
 <!-- PROJECT 02 -->
 
 <article class="project featured">
